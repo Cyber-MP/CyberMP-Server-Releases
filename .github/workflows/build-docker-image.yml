@@ -31,6 +31,7 @@ jobs:
         uses: robinraju/release-downloader@v1.10
         with:
           latest: true
+          preRelease: true
           fileName: "cybermp-server-linux-build*"
           # out-file-path: "assets"
 
